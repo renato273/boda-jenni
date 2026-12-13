@@ -37,7 +37,7 @@ export const wedding = {
     place: 'Parroquia Virgen del Loreto',
     address: 'Asunción · Paraguay',
     time: '19:30 hs',
-    maps: 'https://www.google.com/maps/search/?api=1&query=Parroquia%20Virgen%20del%20Loreto',
+    maps: 'https://maps.app.goo.gl/wWzB7gyop7ZiRVoSA',
   },
 
   reception: {
@@ -55,8 +55,8 @@ export const wedding = {
   },
 
   rsvp: {
-    whatsapp: 'https://wa.me/595982779577',
-    phoneDisplay: '+595 982 779 577',
+    whatsapp: 'https://wa.me/595982415109',
+    phoneDisplay: '+595 982 415 109',
     message:
       'Para nosotros será una alegría enorme compartir este día contigo. Ayúdanos confirmando tu asistencia.',
   },

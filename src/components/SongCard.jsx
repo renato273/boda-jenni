@@ -9,9 +9,6 @@ export default function SongCard({ song, onPlay }) {
         <button type="button" onClick={onPlay}>
           ▶ ESCUCHAR
         </button>
-        <a href={song.youtube} target="_blank" rel="noopener noreferrer">
-          ABRIR EN YOUTUBE
-        </a>
       </div>
     </section>
   )
